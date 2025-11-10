@@ -1,0 +1,167 @@
+.main-container {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.main-title {
+  color: #333;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.button-group {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.nav-button {
+  background-color: #007bff;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin: 0 5px;
+  transition: background-color 0.3s;
+}
+
+.nav-button:hover {
+  background-color: #0056b3;
+}
+
+.css-container {
+  padding: 20px;
+  background-color: #f8f9fa;
+  border-radius: 10px;
+  margin: 20px 0;
+  border: 2px solid #dee2e6;
+}
+
+.css-title {
+  color: #495057;
+  font-size: 24px;
+  margin-bottom: 15px;
+}
+
+.css-text {
+  color: #6c757d;
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+
+.css-button {
+  background-color: #28a745;
+  color: white;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.css-button:hover {
+  background-color: #218838;
+}
+
+.hover-container {
+  padding: 20px;
+  background-color: #fff3cd;
+  border-radius: 10px;
+  margin: 20px 0;
+  border: 2px solid #ffeaa7;
+}
+
+.hover-title {
+  color: #856404;
+  font-size: 24px;
+  margin-bottom: 15px;
+}
+
+.hover-text {
+  color: #664d03;
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+
+.hover-button {
+  background-color: #ffc107;
+  color: #212529;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+.hover-button:hover {
+  background-color: #e0a800;
+  transform: scale(1.05);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.animation-container {
+  padding: 20px;
+  background-color: #d1ecf1;
+  border-radius: 10px;
+  margin: 20px 0;
+  border: 2px solid #bee5eb;
+}
+
+.animation-title {
+  color: #0c5460;
+  font-size: 24px;
+  margin-bottom: 15px;
+}
+
+.animation-text {
+  color: #055160;
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+
+.animated-box {
+  width: 100px;
+  height: 100px;
+  background-color: #17a2b8;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+  0%, 20%, 50%, 80%, 100% {
+    transform: translateY(0);
+  }
+  40% {
+    transform: translateY(-30px);
+  }
+  60% {
+    transform: translateY(-15px);
+  }
+}
+
+.dynamic-section {
+  padding: 20px;
+  border-radius: 10px;
+  margin: 20px 0;
+  transition: all 0.3s ease;
+}
+
+.dynamic-section.css {
+  background-color: #e8f5e8;
+  border: 2px solid #c3e6cb;
+}
+
+.dynamic-section.hover {
+  background-color: #fff3cd;
+  border: 2px solid #ffeaa7;
+}
+
+.dynamic-section.animation {
+  background-color: #d1ecf1;
+  border: 2px solid #bee5eb;
+}

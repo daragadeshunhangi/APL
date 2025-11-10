@@ -1,0 +1,169 @@
+/* Basic Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body and Background */
+body, html {
+  height: 100%;
+  font-family: 'Arial', sans-serif;
+  color: #333;
+
+  /* Background image */
+  background-image: url("https://manofmany.com/wp-content/uploads/2021/06/21-best-plant-nurseries-and-stores-in-sydney-1200x800.jpeg"); 
+  background-size: cover;        
+  background-position: center;   
+  background-repeat: no-repeat;  
+
+  /* Optional: slight overlay to improve readability */
+  position: relative;
+}
+
+body::before {
+  /* Overlay (optional – light tint to make form readable) */
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.2); /* adjust opacity */
+  z-index: -1;
+}
+
+/* Navbar Style */
+.navbar {
+  background-color: rgba(76, 175, 80, 0.9); /* green semi-transparent */
+  padding: 15px 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar-title {
+  color: white;
+  font-size: 24px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.navbar-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.navbar-links li a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+}
+
+.navbar-links li a:hover {
+  text-decoration: underline;
+}
+
+/* Login Form Section */
+.login-form {
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 30px;
+  background-color: rgba(176, 239, 186, 0.9); /* translucent green background */
+  border-radius: 10px;
+  box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.error-message {
+  color: red;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.login-form h2 {
+  text-align: center;
+  color: #4caf50;
+  margin-bottom: 20px;
+  font-size: 28px;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+label {
+  font-size: 16px;
+  color: #333;
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+input[type="email"],
+input[type="password"] {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid #4caf50;
+  border-radius: 8px;
+  font-size: 16px;
+  color: #333;
+  background-color: #f9f9f9;
+  transition: all 0.3s ease;
+}
+
+input[type="email"]:focus,
+input[type="password"]:focus {
+  border-color: #45a049;
+  background-color: #f1f1f1;
+  outline: none;
+}
+
+input[type="submit"] {
+  background-color: #4caf50;
+  color: white;
+  font-size: 18px;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  width: 100%;
+  transition: background-color 0.3s ease;
+}
+
+input[type="submit"]:hover {
+  background-color: #45a049;
+}
+
+.info-text {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 14px;
+  color: #777;
+}
+
+.info-text a {
+  color: #4caf50;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.info-text a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive Styling */
+@media (max-width: 768px) {
+  .login-form {
+    width: 90%;
+    padding: 20px;
+  }
+
+  .navbar-title {
+    font-size: 20px;
+  }
+
+  .navbar-links li {
+    font-size: 16px;
+  }
+}

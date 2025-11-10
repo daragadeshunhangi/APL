@@ -1,0 +1,78 @@
+.admin-register-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #a8e063, #56ab2f);
+  font-family: Arial, sans-serif;
+}
+
+.admin-register-form {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.2);
+  width: 350px;
+  text-align: center;
+}
+
+.admin-register-form h2 {
+  margin-bottom: 20px;
+  color: #2e7d32; /* dark green */
+}
+
+/* Labels and inputs */
+.admin-register-form label {
+  display: block;
+  text-align: left;
+  font-size: 14px;
+  margin-top: 10px;
+  color: #2e7d32;
+}
+
+.admin-register-form input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid #2e7d32;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+}
+
+.admin-register-form input:focus {
+  border-color: #43a047;
+  box-shadow: 0 0 5px #81c784;
+}
+
+/* Button */
+.admin-register-form button {
+  width: 100%;
+  padding: 10px;
+  background-color: #2e7d32;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  margin-top: 20px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.admin-register-form button:hover {
+  background-color: #1b5e20;
+}
+
+/* Messages */
+.error {
+  color: red;
+  font-size: 13px;
+  margin-bottom: 10px;
+}
+
+.success {
+  color: #2e7d32;
+  font-size: 13px;
+  margin-bottom: 10px;
+}
